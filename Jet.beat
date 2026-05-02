@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jet.beat</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #ffffff; }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+    }
+    h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    .subtitle { opacity: 0.95; }
+    .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    .card {
+      background: #111827;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    h2 { margin-bottom: 12px; color: #93c5fd; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .btn {
+      display: inline-block;
+      margin-top: 16px;
+      background: #2563eb;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer { text-align: center; padding: 30px; opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jet.beat</h1>
+    <p class="subtitle">Plataforma moderna de jogos online com depósito mínimo de R$20 e sistema profissional de gerenciamento.</p>
+  </header>  <div class="container">
+    <div class="card">
+      <h2>Jogos Disponíveis</h2>
+      <ul>
+        <li>Crash</li>
+        <li>Slots</li>
+        <li>Roleta</li>
+        <li>Blackjack</li>
+        <li>Jogos temáticos de cassino</li>
+      </ul>
+    </div><div class="card">
+  <h2>Sistema Financeiro</h2>
+  <ul>
+    <li>Depósito mínimo: R$20</li>
+    <li>Integração com Pix</li>
+    <li>Painel administrativo</li>
+    <li>Controle de saldo e transações</li>
+    <li>Gestão de saques com regras transparentes</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Painel da Administração</h2>
+  <ul>
+    <li>Controle de usuários</li>
+    <li>Relatórios financeiros</li>
+    <li>Bônus e promoções</li>
+    <li>Sistema de afiliados</li>
+  </ul>
+  <a href="#" class="btn">Entrar no Painel</a>
+</div>
+
+  </div>  <footer>
+    Jet.beat © 2026
+  </footer>
+</body>
+</html>
